@@ -19,6 +19,10 @@
 
 ![index.html 首页截图](screenshots/index.png)
 
+### character page.html — 角色页
+
+![character page.html 截图](screenshots/character_page.png)
+
 ### framedata.html — 帧数据页
 
 ![framedata.html 截图](screenshots/framedata.png)
