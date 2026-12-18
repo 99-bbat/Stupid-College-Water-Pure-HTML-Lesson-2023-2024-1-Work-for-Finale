@@ -1,0 +1,51 @@
+#banner {
+  margin: 0 auto;
+	width:100%;
+	animation:welcome_banner-fade-away linear;
+	animation-timeline:view(0% 100%);
+	height:1480px;
+	overflow:hidden;
+}
+
+#banner .banner_content{
+	width:auto;
+	height:100%;
+	object-fit: cover;
+	position:relative;
+}
+.banner_content *{
+	position:absolute;
+}
+.banner_content img{
+	left:50%;
+	top:40%;
+	transform:translate(-50%,-50%);
+	width:400px;
+	border-radius:90px;
+	border:1px solid white;
+	box-shadow:inset 0 0 8px rgba(255, 255, 255, 1.0);
+	filter:drop-shadow(0 0 50px rgba(80, 165, 255, 1.0)) drop-shadow(0 0 300px rgba(80, 165, 255, 1.0));
+	
+}
+.banner_content p{
+	color:white;
+	font-size:4em;
+	font-weight:bold;
+	left:50%;
+	top:58%;
+	transform:translate(-50%,-50%);
+	text-align:center;
+	width:auto;
+	text-shadow:0 0 30px rgba(80, 165, 255, 1.0);
+}
+@keyframes welcome_banner-fade-away{
+	from{
+		opacity:1;
+		scale:1;
+	}
+	to{
+		opacity:0;
+		scale:1.4;
+	}
+}
+

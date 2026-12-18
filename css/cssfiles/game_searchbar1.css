@@ -1,0 +1,119 @@
+::placeholder {
+  		color: #4d576c;
+  		opacity: 1; /* Firefox */
+  	}
+  	input{
+  		border:none;
+  	}
+  	input:focus{
+  		outline-width: 0;
+  	}
+  	#game_searchbar {
+  		width:60vw;
+		max-width:740px;
+  		height:50px;
+		margin:0 auto;
+  		margin-top:30px;
+		font-family: 'Play', Tahoma, Geneva, Verdana, sans-serif;
+  	}
+	#game_searchbar form{
+		width:100%;
+	}
+  	#game_searchbar .icon{
+  		position:absolute;
+  		width:24px;
+  		height:24px;
+  		margin-left:14px;
+  		margin-top:14px;
+		z-index:99998;
+  	}
+  	#game_searchbar .icon path{
+  		fill:#4d576c;
+  	}
+  	#game_searchbar input{
+  		position:absolute;
+  		width:100%;
+		max-width:740px;
+  		height:50px;
+  		border-radius:10px;
+  		background:#1e212a;
+  		font-size:20px;
+  		color:#b7bdcf;
+  		padding-left:50px;
+  		box-sizing:border-box;
+  		z-index:99998;
+  	}
+  	#game_searchbar input:hover{
+  		background:#262a36;
+  	}
+  	#game_searchbar input:focus{
+  		background:#262a36;
+  		border:0.3px solid #8191b6;
+  		
+  		
+  		
+  	}
+  	#game_searchbar input:focus~svg path{
+  		fill:#90a4ca;
+  	}
+	#game_searchbar #game_searchinput_effect{
+		position:absolute;
+		width:740px;
+		height:50px;
+		border-radius:10px;
+		transform:scaleX(0);
+		
+	}
+	#game_searchbar input:focus~svg~#game_searchinput_effect{
+		animation:game_searchbar_act 0.8s cubic-bezier(0, 0.49, 0.25, 1);
+		transform:scaleX(1);
+		box-shadow:0 0 10px rgba(144,164,202,0.2);
+	}
+	#game_searchbar #game_searchlist{
+		position:absolute;
+		margin-top:60px;
+		width:740px;
+		height:400px;
+		border-radius:10px;
+		backdrop-filter: blur(15px);
+		background:rgba(29, 34, 42, 0.6);
+		z-index:99999;
+		display:none;
+		overflow:hidden;
+		box-shadow:0 0 40px rgba(29, 34, 42, 1),
+					0 0 100px 0 rgba(144,164,202,0.2) inset;
+	}
+	#game_searchbar #game_searchlist ul{
+		list-style:none;
+		display:block;
+		overflow:hidden;
+	}
+	#game_searchbar #game_searchlist ul li{
+		height:60px;
+		line-height:60px;
+		padding:0 30px;
+		border-bottom:1px solid rgba(255,255,255,0.1);
+		box-sizing: content-box;
+		font-size:1.5em;
+	}
+	#game_searchbar #game_searchlist ul li:hover{
+		background:rgba(255,255,255,0.1);
+		transition:0.3s;
+	}
+  	@keyframes game_searchbar_act{
+  		0%{
+			transform:scaleX(0);
+  			box-shadow:0 0 0px 60px rgba(144,164,202,0);
+  		}
+  		10%{
+			transform:scaleX(0.6);
+			background:rgba(144,164,202,1);
+  			box-shadow:0 0 10px 30px rgba(151, 173, 212, 0.6);
+  		}
+  		100%{
+			transform:scaleX(1.2) scaleY(0.7);
+			filter:blur(30px);
+			background:rgba(144,164,202,0);
+  			box-shadow:0 0 10px rgba(144,164,202,0);
+  		}
+  	}

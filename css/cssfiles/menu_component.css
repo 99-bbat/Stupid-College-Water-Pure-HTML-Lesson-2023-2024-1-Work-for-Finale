@@ -1,0 +1,167 @@
+header {
+  background-color: rgba(20,20, 26, 1);
+  font-size: 1.5em;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	position:fixed;
+	width:100%;
+	z-index:99999;
+	transition:background-color 0.5s;
+}
+nav{
+	top:0;
+	
+}
+nav .menu1{
+	border-bottom:1px solid rgb(40 40 52);
+}
+nav .menu2{
+	border-bottom:1px solid rgb(40 40 52);
+}
+
+nav .menu1 {
+	height:80px;
+	display:flex;
+	justify-content: center;
+	align-items:bottom;
+  list-style-type: none;
+	position:relative;
+}
+.menu_not_at_top{
+	background-color: rgba(20, 20 ,26, 0.75);
+	backdrop-filter:blur(30px);
+}
+nav .menu1 li {
+  margin:0 15px;
+  width:400px;
+  font-weight:bolder;
+  line-height:80px;
+	
+}
+nav .menu1 .menu1_welcome {
+}
+nav .menu1 .menu1_selected {
+  border-bottom:2px solid white;
+}
+nav .menu1 .menu1_selected svg path{
+  stroke:white;
+}
+nav .menu1 .menu1_selected svg{
+	filter:drop-shadow(0 3px 5px white);
+}
+nav .menu1 .menu1_selected a{
+	color:white;
+}
+
+nav .menu1 li a {
+  text-decoration: none;
+  color: #65696a;
+  padding: 5px;
+  display:flex;
+  align-items:center;
+  transition: color 0.3s ease;
+	justify-content: center;
+}
+nav .menu1 li a svg{
+  width:40px;
+  height:40px;
+  margin-right:10px;
+}
+
+
+nav .menu1 li a:hover {
+  color: #e1efee;
+}
+.menu2{
+	display:none;
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+hr{
+	border:1px solid rgba(255,255,255,0.1);
+	margin:0px auto;
+	width:52%;
+}
+
+
+
+.title{
+	margin:0 auto;
+	text-align:center;
+	color:rgb(255,255,255,0.9);
+	font-size:4em;
+}
+
+nav .menu2{
+	height:80px;
+		display:flex;
+		justify-content: space-between;
+		align-items:bottom;
+	list-style-type: none;
+}
+nav .menu2 li{
+	overflow:hidden;
+	
+}
+nav .menu2 .website_logo{
+	flex:1;
+}
+nav .menu2 .website_logo img{
+	height:80%;
+	padding:10px;
+}
+nav .menu2 .website_search{
+	flex:2.7;
+	display:flex;
+	margin:0 200px;
+	align-items:center;
+}
+nav .menu2 .website_search input{
+	width:100%;
+	height:70%;
+	border-radius:14px;
+	box-sizing:border-box;
+	padding:20px;
+	color:white;
+}
+nav .menu2 .website_search input{
+	
+}
+nav .menu2 .website_usertab{
+	flex:1;
+}
+nav .menu2 .website_usertab ul{
+	display:flex;
+	justify-content:right;
+	list-style:none;
+}
+nav .menu2 .website_usertab ul li{
+	flex:1;
+	display:flex;
+	justify-content: center;
+	align-items:center;
+}
+nav .menu2 .website_usertab ul li svg{
+	height:60%;
+	width:60%;
+}
+nav .menu2 .website_usertab ul .usertab_helper svg{
+	height:60%;
+	width:60%;
+}
+nav .menu2 .website_usertab ul .usertab_email svg{
+	height:60%;
+	width:25%;
+}
+nav .menu2 .website_usertab ul .usertab_face svg{
+	height:60%;
+	width:30%;
+}
+nav .menu2 .website_usertab ul li svg path{
+	stroke:white;
+	fill:white;
+}
