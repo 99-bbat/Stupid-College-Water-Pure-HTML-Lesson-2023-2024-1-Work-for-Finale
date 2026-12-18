@@ -13,6 +13,18 @@
 - `framedata.html` — 帧数据页
 - `character page.html` — 角色页
 
+## 截图
+
+### index.html — 首页
+
+![index.html 首页截图](screenshots/index.png)
+
+### framedata.html — 帧数据页
+
+![framedata.html 截图](screenshots/framedata.png)
+
+> 帧数据页在提交时仍是无样式的草稿状态，主体内容未完成，故截图如此，保留原貌。
+
 ## 打开
 
 直接用浏览器打开 `index.html` 即可。页面引用的 jQuery / PixiJS / Google Fonts 来自 CDN，
